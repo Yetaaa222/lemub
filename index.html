@@ -1382,9 +1382,7 @@
         var f = new FormData(e.target);
         var subject = f.get('service') + ' — Enquiry from ' + f.get('name');
         var body =
-          'Name: ' + f.get('name') +
-          '\nEmail: ' + f.get('email') +
-          '\nArea of Enquiry: ' + f.get('service') +
+
           '\n\n' + f.get('message');
 
         location.href =
